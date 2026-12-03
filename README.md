@@ -525,9 +525,9 @@ A robust investment strategy should combine these screening insights with verifi
 
 **Vedant Arora**
 
-B.Tech Student | Aspiring Data Analyst
+B.Tech Grad | Data Analyst
 
-Technical Interests: Python, SQL, Power BI, Data Analytics and Business Intelligence.
+Technical Focus: Python, SQL, Power BI, Data Analytics and Business Intelligence.
 
 - GitHub: [Vedant-Ar](https://github.com/Vedant-Ar)
 
@@ -536,7 +536,7 @@ Technical Interests: Python, SQL, Power BI, Data Analytics and Business Intellig
 ## Acknowledgement
 
 **India EV Adoption & Charging Infrastructure Strategy**  
-A data analytics case study focused on EV market intelligence, state-level adoption patterns and public charging infrastructure assessment.
+An independent data analytics case study examining India's electric vehicle market, state-level adoption patterns, vehicle-category dynamics and public charging infrastructure distribution.
 
 If you find this project useful, feel free to ⭐ the repository!
 
