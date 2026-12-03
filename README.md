@@ -1,0 +1,2 @@
+# India-EV-Adoption-Charging-Infrastructure-Strategy
+A data-driven assessment of India's EV ecosystem, integrating 6 years of vehicle registrations, charging infrastructure &amp; demographic data across 36 states/UTs. Evaluates market growth, adoption patterns, dynamics &amp; regional infrastructure disparities to derive insights for strategic charging infrastructure planning &amp; investment prioritisation
