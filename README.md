@@ -520,12 +520,8 @@ A robust investment strategy should combine these screening insights with verifi
 
 ---
 
+
 ## Author
-
-**India EV Adoption & Charging Infrastructure Strategy**  
-A data analytics case study focused on EV market intelligence, state-level adoption patterns and public charging infrastructure assessment.
-
-## 11. Author
 
 **Vedant Arora**
 
@@ -537,7 +533,7 @@ Technical Interests: Python, SQL, Power BI, Data Analytics and Business Intellig
 
 ---
 
-## 13. Acknowledgement
+## Acknowledgement
 
 **India EV Adoption & Charging Infrastructure Strategy**  
 A data analytics case study focused on EV market intelligence, state-level adoption patterns and public charging infrastructure assessment.
