@@ -501,44 +501,7 @@ These additions would help move from comparative screening indicators towards a 
 - **District labels require validation.** The 1,288 distinct district labels are dataset labels, not a verified count of current administrative districts.
 - **Geographic and temporal alignment is approximate.** January–October 2025 registrations are compared with an infrastructure snapshot from 26 October 2025; this is a close period match, not a perfect point-in-time measure.
 
-## 9. Repository structure
-
-The repository is organised to separate source data, cleaned outputs, analysis notebooks, SQL work and dashboard deliverables.
-
-```text
-India_EV_Analytics_Project/
-│
-├── README.md
-├── DATA_SOURCES.md
-│
-├── 01_Raw_Data/
-│   ├── VAHAN_EV_Registrations/
-│   ├── VAHAN_Total_Registrations/
-│   ├── VAHAN_Monthly_Data/
-│   ├── EV_Category_Data/
-│   ├── BEE_Charging_Infrastructure/
-│   └── Population_Projections/
-│
-├── 02_Cleaned_Data/
-│   ├── EV_Charging_Stations_Cleaned.xlsx
-│   └── India_EV_Market_Monthly_2020_2025.xlsx
-│
-├── 03_Python_Notebooks/
-│   └── 01_Cleaning.ipynb
-│
-├── 04_SQL_Analysis/
-│
-├── 05_PowerBI/
-│
-├── 06_Reports_and_Insights/
-│
-└── assets/
-    └── eda/
-```
-
-*Adjust the folder names in this diagram to match the final repository before publishing.*
-
-## 10. Tools and technologies
+## 9. Tools and technologies
 
 - **Python:** Pandas, NumPy
 - **Visualisation:** Matplotlib, Seaborn
@@ -547,7 +510,7 @@ India_EV_Analytics_Project/
 
 SQL and Power BI folders are reserved for subsequent stages of the project and should be populated when those analyses and dashboard deliverables are complete.
 
-## 11. Conclusion
+## 10. Conclusion
 
 India's EV market has moved from a relatively small registration base to a substantially larger market in six years. Yet the growth is not uniform across vehicle segments or states, and the listed public charging infrastructure is geographically concentrated. The integrated analysis demonstrates why market size, penetration, population and infrastructure distribution must be considered together.
 
@@ -557,23 +520,27 @@ A robust investment strategy should combine these screening insights with verifi
 
 ---
 
-## 12. How to reproduce the analysis
-
-1. Clone or download this repository.
-2. Install the required Python libraries:
-
-   ```bash
-   pip install pandas numpy matplotlib seaborn openpyxl jupyter
-   ```
-
-3. Place the source datasets in the corresponding `01_Raw_Data/` folders.
-4. Update file paths in the notebook to match your local directory structure.
-5. Open and run `03_Python_Notebooks/01_Cleaning.ipynb` in Jupyter Notebook or JupyterLab.
-6. Review the generated cleaned datasets, summary tables and visualisations.
-
-**Reproducibility note:** The original notebook contains local file paths. These should be converted to relative paths or a configurable project data directory before the notebook is run on another machine.
-
 ## Author
 
 **India EV Adoption & Charging Infrastructure Strategy**  
 A data analytics case study focused on EV market intelligence, state-level adoption patterns and public charging infrastructure assessment.
+
+## 11. Author
+
+**Vedant Arora**
+
+B.Tech Student | Aspiring Data Analyst
+
+Technical Interests: Python, SQL, Power BI, Data Analytics and Business Intelligence.
+
+- GitHub: [Vedant-Ar](https://github.com/Vedant-Ar)
+
+---
+
+## 13. Acknowledgement
+
+**India EV Adoption & Charging Infrastructure Strategy**  
+A data analytics case study focused on EV market intelligence, state-level adoption patterns and public charging infrastructure assessment.
+
+If you find this project useful, feel free to ⭐ the repository!
+
